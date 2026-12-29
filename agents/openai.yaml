@@ -1,0 +1,13 @@
+interface:
+  display_name: VISUALFX
+  short_description: Reusable materials, lighting and visual effects
+  default_prompt: Use $visualfx to improve visual quality without changing scene ownership.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
